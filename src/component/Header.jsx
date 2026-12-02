@@ -37,7 +37,7 @@ const Header = () => {
         </p>
         <p className="flex items-center space-x-1 text-xs">
           <span>
-            <a href={`tel:+4917655471593`}>
+            <a href={`tel:+4917689072689`}>
               <IoIosCall fontSize="1rem" />
             </a>
           </span>
@@ -48,7 +48,7 @@ const Header = () => {
             width={20}
             style={{ borderRadius: "3px" }}
           />
-          <span> +49-17655471593</span>
+          <span> +49 176 89072689</span>
         </p>
         <p className="flex items-center space-x-1 text-xs">
           <span>

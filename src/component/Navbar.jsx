@@ -73,7 +73,7 @@ const Navbar = () => {
             />
           ) : (
             <div className="flex space-x-4">
-              <a href={`tel:+917276440061`}>
+              <a href={`tel:+4917689072689`}>
                 <IoIosCall className="text-black text-xl sm:text-2xl" />
               </a>
 
