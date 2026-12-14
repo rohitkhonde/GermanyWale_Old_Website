@@ -19,7 +19,7 @@ const Header = () => {
         <p className="flex items-center space-x-1 text-xs">
           <span>
             <Link
-              to="https://wa.me/8484977234"
+              to="https://wa.me/4917689072689"
               className="whatsapp_float"
               target="_blank"
               rel="noopener noreferrer"
@@ -33,7 +33,7 @@ const Header = () => {
               />
             </Link>
           </span>
-          <span>+91-8484977234</span>
+          <span>+49-176-89072689</span>
         </p>
         <p className="flex items-center space-x-1 text-xs">
           <span>
@@ -52,7 +52,7 @@ const Header = () => {
         </p>
         <p className="flex items-center space-x-1 text-xs">
           <span>
-            <a href="mailto:saurabh@germanywale.com">
+            <a href="mailto:namrata@germanywale.com">
               <img
                 src={gmail}
                 alt="gmail"
@@ -62,7 +62,7 @@ const Header = () => {
               />
             </a>
           </span>
-          <span> saurabh@germanywale.com</span>
+          <span> namrata@germanywale.com</span>
         </p>
       </div>
       <div className="flex space-x-4">
